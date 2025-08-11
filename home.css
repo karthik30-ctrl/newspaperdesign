@@ -1,0 +1,82 @@
+body {
+    font-family: Georgia, serif;
+    background-color: #f8f4ec;
+    margin: 0;
+    padding: 0;
+}
+.newspaper {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 3em;
+    margin: 0;
+}
+
+header .date {
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 5px;
+}
+
+.main-article {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-article h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.main-article img {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+}
+
+.main-article p {
+    font-size: 1.1em;
+    line-height: 1.6em;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.side-article {
+    border-top: 1px dashed #aaa;
+    margin-top: 30px;
+    padding-top: 20px;
+    background: #f3f3f3;
+    padding: 20px;
+}
+
+.side-article h3 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+.side-article ul {
+    list-style: square;
+    padding-left: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ccc;
+    font-size: 0.9em;
+    color: #777;
+}
+*/
